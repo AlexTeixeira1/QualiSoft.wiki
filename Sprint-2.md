@@ -15,10 +15,12 @@ Esta sprint tinha o objetivo de entregar os artefatos descritos nas fases do SCR
   - Entidade Start Form: Document Publication Start Form.
   - Entidades User Tasks: Create Document, Review Document, Approve Document e Publish Document
 
+![image](https://github.com/AlexTeixeira1/QualiSoft/assets/56642493/47279872-834f-4dcc-b24f-b3869dfabb67)
 
 Tendo como resultado a execução do PAIS em um fluxo simples:
 
-![image](https://github.com/AlexTeixeira1/QualiSoft/assets/56642493/47279872-834f-4dcc-b24f-b3869dfabb67)
+[Screencast from 13-06-2023 12:26:36.webm](https://github.com/AlexTeixeira1/QualiSoft/assets/56642493/1fae738a-7261-430f-ae84-076db03494d4)
+
 
 
 ### Tarefas a fazer
