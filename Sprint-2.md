@@ -2,15 +2,18 @@
 
 ### Objetivos da Sprint
 Esta sprint tinha o objetivo de entregar os artefatos descritos nas fases do SCRUB4PA sendo estas:
-- Json das Entidades 
-- Json dos Forms
-- PAIS executando
+- Json das Entidades. 
+- Json dos Forms.
+- PAIS executando.
 
 ### Tarefas completas
-- Atualização e modelagem do BPMN pelo Camunda
-- Scaffolding do projeto
+- Atualização e modelagem do BPMN pelo Camunda.
+- Scaffolding do projeto.
 - Criação dos 4 tipos de entidades necessárias sendo estas:
-  -
+  - Entidade de Domínio: Document Publication.
+  - Entidade Process Binding: Document Publication Process.
+  - Entidade Start Form: Document Publication Start Form.
+  - Entidades User Tasks: Create Document, Review Document, Approve Document e Publish Document
 
 
 Tendo como resultado a execução do PAIS em um fluxo simples:
