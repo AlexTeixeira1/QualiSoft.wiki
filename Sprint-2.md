@@ -6,7 +6,7 @@ Esta sprint tinha o objetivo de entregar os artefatos descritos nas fases do SCR
 - Json dos Forms.
 - PAIS executando.
 
-### Tarefas completas
+### Tarefas da Sprint
 - Atualização e modelagem do BPMN pelo Camunda.
 - Scaffolding do projeto.
 - Criação dos 4 tipos de entidades necessárias sendo estas:
@@ -31,7 +31,7 @@ Busca-se na próxima sprint:
 - Checklist BPMN, etc.
 
 ### Aprendizados
-- No momento da modelagem não foi insirido o campo conteúdo como atributo de documento.
+- No momento da modelagem não foi inserido o campo conteúdo como atributo de documento.
 - A tarefa de publicar documento não se torna tão necessária caso o documento sempre seja aprovado.
 - A construção do BPMN é de extrema importância para entendimento e fluxo do processo e das tasks.
 
