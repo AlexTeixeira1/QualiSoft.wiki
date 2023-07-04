@@ -5,7 +5,7 @@ Esta sprint tinha o objetivo de entregar os artefatos descritos nas fases do SCR
 - Implementação de Gateways
 - Implementação do uso de Serviços
 
-### Tarefas completas
+### Tarefas da Sprint
 - Atualização e modelagem do BPMN pelo Camunda.
 - Criação de Gateways:
   - Para validar o fluxo de aprovação
